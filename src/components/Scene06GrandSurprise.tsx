@@ -22,7 +22,6 @@ export function Scene06GrandSurprise() {
       className="relative flex min-h-dvh w-full flex-col items-center justify-center overflow-hidden px-6 py-28 text-center"
       aria-labelledby="grand-heading"
     >
-      {/* Dynamic stage spotlight */}
       <div
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_65%_50%_at_50%_50%,rgba(124,92,255,0.22),rgba(229,192,123,0.08)_42%,transparent_75%)]"
         aria-hidden="true"
@@ -37,9 +36,9 @@ export function Scene06GrandSurprise() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.45 }}
           transition={{ duration: 0.85 }}
-          className="text-[11px] font-medium tracking-[0.36em] text-[#e5c07b] uppercase sm:text-xs"
+          className="text-xs font-medium tracking-[0.26em] text-[#e5c07b] sm:text-sm"
         >
-          Celebrate Every Moment
+          हर पल का जश्न मनाओ
         </motion.p>
 
         <motion.h2
@@ -48,11 +47,11 @@ export function Scene06GrandSurprise() {
           whileInView={{ opacity: 1, scale: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 1.05, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
-          className="text-gold-shimmer mt-6 font-serif text-[clamp(3rem,10.5vw,7rem)] font-semibold leading-[0.98] tracking-[0.03em] drop-shadow-[0_0_45px_rgba(229,192,123,0.34)]"
+          className="text-gold-shimmer mt-6 font-serif text-[clamp(2.7rem,9.5vw,6.2rem)] font-bold leading-[1.18] drop-shadow-[0_0_45px_rgba(229,192,123,0.34)]"
         >
-          HAPPY BIRTHDAY
+          जन्मदिन मुबारक
           <br />
-          ADITYA!
+          आदित्य!
         </motion.h2>
 
         <motion.p
@@ -60,10 +59,10 @@ export function Scene06GrandSurprise() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.45 }}
           transition={{ duration: 0.9, delay: 0.35 }}
-          className="mt-8 max-w-xl text-[15px] font-light leading-relaxed text-[#dfd9e8] sm:text-lg"
+          className="mt-8 max-w-xl text-base font-light leading-relaxed text-[#e3ddec] sm:text-lg"
         >
-          Here&apos;s to bright horizons, proud milestones, genuine smiles, and a
-          remarkable year ahead — 27 December.
+          उज्ज्वल भविष्य, बड़ी उपलब्धियों, सच्ची मुस्कुराहट और खुशहाल ज़िंदगी के नाम —
+          27 दिसंबर।
         </motion.p>
 
         <motion.div
@@ -77,10 +76,10 @@ export function Scene06GrandSurprise() {
             id="launch-fireworks-btn"
             type="button"
             onClick={launchSalute}
-            className="luxury-glass inline-flex min-h-[48px] items-center gap-2.5 rounded-full px-7 py-3 text-xs font-medium tracking-[0.2em] text-[#f5e2ba] uppercase transition-all duration-300 hover:scale-[1.04] hover:border-[#e5c07b]/60 hover:shadow-[0_0_32px_rgba(229,192,123,0.32)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#e5c07b] active:scale-[0.97]"
+            className="luxury-glass inline-flex min-h-[48px] items-center gap-2.5 rounded-full px-7 py-3 text-xs font-medium text-[#f5e2ba] transition-all duration-300 hover:scale-[1.04] hover:border-[#e5c07b]/60 hover:shadow-[0_0_32px_rgba(229,192,123,0.32)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#e5c07b] active:scale-[0.97] sm:text-sm"
           >
             <Sparkles className="h-4 w-4 text-[#e5c07b]" />
-            <span>Launch Fireworks Salute</span>
+            <span>आतिशबाज़ी फिर से चलाएँ</span>
           </button>
         </motion.div>
       </div>

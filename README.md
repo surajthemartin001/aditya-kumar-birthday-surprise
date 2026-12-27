@@ -1,83 +1,39 @@
-# Aditya Kumar — The Ultimate Birthday Surprise Experience
+# आदित्य कुमार — जन्मदिन का अनमोल सरप्राइज़ (हिंदी संस्करण)
 
-A cinematic, interactive digital birthday gift crafted exclusively for **Aditya Kumar** (27 December) by **Suraj Kumar**. Designed with midnight-black, deep-navy, royal-purple, and champagne-gold aesthetics, smooth scroll storytelling, interactive celebrations, and original ambient music.
+**सूरज कुमार** की ओर से **आदित्य कुमार** (27 दिसंबर) के लिए बनाया गया एक ख़ास, इंटरैक्टिव, सिनेमैटिक हिंदी जन्मदिन डिजिटल उपहार।
 
-## Live Website
+## लाइव वेबसाइट
 
 - **GitHub Pages (Public):** `https://surajthemartin001.github.io/aditya-kumar-birthday-surprise/`
 
-## Birthday Experience Features
+## मुख्य विशेषताएँ
 
-1. **Scene 01 — The Mysterious Introduction:** Drifting starfield, glowing ambient aura, atmospheric typography, and a cinematic **"Discover Your Surprise"** transition with star-warp boost.
-2. **Scene 02 — The Special Reveal:** Letter-by-letter champagne-gold lighting reveal of **ADITYA KUMAR**.
-3. **Scene 03 — The Birthday Celebration:** Handcrafted tiered 3D-depth birthday cake with 5 glowing animated candles, metallic floating balloons, interactive candle blow-out animation, wispy smoke puffs, golden confetti burst, and wish reveal (with **Relight Candles** support).
-4. **Scene 04 — A Little Message For You:** Calm, scroll-triggered editorial storytelling sequence.
-5. **Scene 05 — The Wishes:** Four glassmorphism wish cards with pointer-tracked 3D tilt hover and subtle champagne cursor lighting.
-6. **Scene 06 — The Grand Surprise:** Full-screen celebratory stage featuring an optimized 60fps HTML5 Canvas golden fireworks engine, floating balloons, and a **"Launch Fireworks Salute"** trigger.
-7. **Scene 07 — Personal Message From Suraj:** Tactile digital letter card with wax-seal monogram crest, heartfelt message from **Suraj Kumar**, animated handwritten script signature, and **Replay Experience** button.
-8. **Optional Ambient Music:** Muted-by-default Web Audio API ambient celesta & warm pad synthesizer — zero copyrighted audio assets, zero forced autoplay, and graceful fallback when audio is unavailable.
+1. **रहस्यमयी शुरुआत** — चमकते सितारों और सुहाने माहौल के साथ **"अपना सरप्राइज़ खोलें"** बटन।
+2. **विशेष नाम रिवील** — सुनहरी रोशनी के साथ **आदित्य कुमार** का ख़ूबसूरत आगमन।
+3. **इंटरैक्टिव जन्मदिन केक** — 5 जलती हुई मोमबत्तियाँ, गुब्बारे, मोमबत्ती बुझाने पर कॉन्फेटी की बारिश, दिल की दुआ और **मोमबत्तियाँ फिर जलाएँ** विकल्प।
+4. **10 अनलॉक होने वाले अनमोल गिफ्ट्स (ख़ास आकर्षण!)** — 10 सजाए हुए सरप्राइज़ पैकेट्स; हर पैकेट में अलग शायरी, सेहत-शांति की दुआ, सफलता का सुनहरा टिकट, जीने के 3 सुनहरे मंत्र, और **10वाँ शाही महा-सरप्राइज़ लिफ़ाफ़ा**! अनलॉक प्रोग्रेस बार, **"सभी खोलें"** और **"फिर से पैक करें"** सुविधा के साथ।
+5. **एक प्यारा संदेश और 4 दिल से दुआएँ** — 3D टिल्ट ग्लास कार्ड्स के साथ।
+6. **महा-जश्न (आतिशबाज़ी)** — HTML5 Canvas पर 60fps सुनहरी आतिशबाज़ी और **"आतिशबाज़ी फिर से चलाएँ"** बटन।
+7. **सूरज कुमार का व्यक्तिगत पत्र** — वैक्स-सील मोनोग्राम और एनिमेटेड हस्तलिखित हिंदी हस्ताक्षर (`सूरज कुमार`) के साथ।
+8. **वैकल्पिक मधुर संगीत** — Web Audio API पर बना बिना कॉपीराइट वाला शांत संगीत (डिफ़ॉल्ट रूप से बंद, यूज़र के क्लिक करने पर चालू)।
 
-## Technologies Used
+## तकनीकें (Tech Stack)
 
-- **React 19** + **TypeScript**
-- **Vite** (configured with `base: '/aditya-kumar-birthday-surprise/'` for GitHub Pages)
+- **React 19** + **TypeScript** + **Vite**
 - **Tailwind CSS v4**
-- **Framer Motion** (scroll-triggered choreography, `MotionConfig` reduced-motion support)
+- **Framer Motion**
 - **Lucide Icons**
-- **HTML5 Canvas** (Starfield, Fireworks, Confetti) & **Web Audio API** (Ambient Melody & Chimes)
+- **Noto Serif Devanagari**, **Noto Sans Devanagari**, और **Kalam** फॉन्ट्स
+- **HTML5 Canvas** (सितारे, कॉन्फेटी, आतिशबाज़ी) व **Web Audio API**
 
-## Project Structure
-
-```text
-aditya-kumar-birthday-surprise/
-├── .github/workflows/deploy.yml   # Automated GitHub Pages deployment
-├── public/
-│   ├── .nojekyll                  # Disable Jekyll processing
-│   └── favicon.svg                # Bespoke gold star favicon
-├── src/
-│   ├── components/
-│   │   ├── ConfettiBurst.tsx
-│   │   ├── FireworksCanvas.tsx
-│   │   ├── LuxuryBalloons.tsx
-│   │   ├── MusicControl.tsx
-│   │   ├── ProgressRail.tsx
-│   │   ├── Scene01Intro.tsx
-│   │   ├── Scene02Reveal.tsx
-│   │   ├── Scene03Celebration.tsx
-│   │   ├── Scene04Message.tsx
-│   │   ├── Scene05Wishes.tsx
-│   │   ├── Scene06GrandSurprise.tsx
-│   │   ├── Scene07Letter.tsx
-│   │   └── StarfieldCanvas.tsx
-│   ├── utils/
-│   │   └── musicEngine.ts
-│   ├── App.tsx
-│   ├── index.css
-│   └── main.tsx
-├── index.html
-├── package.json
-└── vite.config.ts
-```
-
-## Local Development
+## लोकल डेवलपमेंट
 
 ```bash
 npm install
 npm run dev
-```
-
-## Production Build
-
-```bash
-npm run lint
 npm run build
-npm run preview
 ```
 
-## Deployment
+## क्रेडिट
 
-This repository automatically builds and deploys to **GitHub Pages** via `.github/workflows/deploy.yml` whenever commits are pushed to the `main` branch.
-
-## Credits
-
-Made with best wishes for **Aditya Kumar** by **Suraj Kumar** — 27 December.
+**हार्दिक शुभकामनाओं सहित निर्मित — सूरज कुमार** (27 दिसंबर)

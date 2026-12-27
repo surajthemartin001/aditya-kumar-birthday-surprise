@@ -12,26 +12,26 @@ interface WishItem {
 const WISHES: WishItem[] = [
   {
     number: '01',
-    label: 'Peace & Joy',
-    text: 'May your life always be filled with happiness, peace, and beautiful moments.',
+    label: 'शांति और ख़ुशियाँ',
+    text: 'तुम्हारा जीवन हमेशा खुशियों, मन की शांति और ख़ूबसूरत पलों से भरा रहे।',
     icon: Sun,
   },
   {
     number: '02',
-    label: 'New Chapters',
-    text: 'May every new chapter bring you opportunities, confidence, and success.',
+    label: 'नए अवसर',
+    text: 'आने वाला हर नया अध्याय तुम्हारे लिए नए मौके, आत्मविश्वास और सफलता लेकर आए।',
     icon: Compass,
   },
   {
     number: '03',
-    label: 'Keep Growing',
-    text: 'Keep exploring, keep growing, and keep making unforgettable memories.',
+    label: 'आगे बढ़ते रहो',
+    text: 'यूँ ही कुछ नया सीखते रहो, आगे बढ़ते रहो और जीवन की अनगिनत अच्छी यादें बनाते रहो।',
     icon: Sparkles,
   },
   {
     number: '04',
-    label: 'Bright Days',
-    text: 'May this year bring you countless reasons to smile.',
+    label: 'मुस्कुराहट के कारण',
+    text: 'दुआ है कि यह पूरा साल तुम्हें दिल से मुस्कुराने के अनगिनत कारण दे।',
     icon: Heart,
   },
 ];
@@ -79,7 +79,6 @@ function TiltWishCard({ wish, index }: { wish: WishItem; index: number }) {
         }}
         className="luxury-glass group relative flex h-full flex-col justify-between overflow-hidden rounded-3xl p-7 text-left sm:p-8"
       >
-        {/* Pointer-tracked subtle champagne sheen */}
         <div
           className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
           style={{
@@ -92,16 +91,16 @@ function TiltWishCard({ wish, index }: { wish: WishItem; index: number }) {
           <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[#e5c07b]/25 bg-[#e5c07b]/[0.08] text-[#e5c07b] transition-transform duration-300 group-hover:scale-105 group-hover:border-[#e5c07b]/55">
             <Icon className="h-5 w-5" strokeWidth={1.6} />
           </div>
-          <span className="font-serif text-lg tracking-[0.14em] text-[#e5c07b]/55">
+          <span className="font-serif text-lg tracking-[0.14em] text-[#e5c07b]/60">
             {wish.number}
           </span>
         </div>
 
         <div className="relative z-10 mt-10">
-          <p className="text-[10px] font-semibold tracking-[0.28em] text-[#e5c07b]/80 uppercase">
+          <p className="text-xs font-semibold tracking-[0.12em] text-[#e5c07b]/85">
             {wish.label}
           </p>
-          <p className="mt-3 font-serif text-[1.45rem] font-normal leading-[1.35] text-[#f8f6f2] sm:text-[1.6rem]">
+          <p className="mt-3 font-serif text-[1.35rem] font-normal leading-[1.52] text-[#f8f6f2] sm:text-[1.48rem]">
             {wish.text}
           </p>
         </div>
@@ -124,9 +123,9 @@ export function Scene05Wishes() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.45 }}
             transition={{ duration: 0.8 }}
-            className="text-[11px] font-medium tracking-[0.34em] text-[#e5c07b]/85 uppercase sm:text-xs"
+            className="text-xs font-medium tracking-[0.26em] text-[#e5c07b]/90 sm:text-sm"
           >
-            For The Year Ahead
+            आने वाले साल के लिए
           </motion.p>
           <motion.h2
             id="wishes-heading"
@@ -134,9 +133,9 @@ export function Scene05Wishes() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.45 }}
             transition={{ duration: 0.9, delay: 0.1 }}
-            className="mt-4 font-serif text-[clamp(2.2rem,6vw,3.8rem)] font-medium leading-[1.1] text-[#f8f6f2]"
+            className="mt-4 font-serif text-[clamp(2rem,5.8vw,3.5rem)] font-semibold leading-[1.2] text-[#f8f6f2]"
           >
-            Four Wishes For <span className="text-gold-shimmer">Aditya</span>
+            आदित्य के लिए <span className="text-gold-shimmer">चार दिल से दुआएँ</span>
           </motion.h2>
         </div>
 

@@ -9,6 +9,7 @@ import { Scene04Message } from './components/Scene04Message';
 import { Scene05Wishes } from './components/Scene05Wishes';
 import { Scene06GrandSurprise } from './components/Scene06GrandSurprise';
 import { Scene07Letter } from './components/Scene07Letter';
+import { SceneGifts } from './components/SceneGifts';
 import { StarfieldCanvas } from './components/StarfieldCanvas';
 import { musicEngine } from './utils/musicEngine';
 
@@ -74,6 +75,7 @@ export default function App() {
               <ProgressRail />
               <Scene02Reveal />
               <Scene03Celebration />
+              <SceneGifts />
               <Scene04Message />
               <Scene05Wishes />
               <Scene06GrandSurprise />

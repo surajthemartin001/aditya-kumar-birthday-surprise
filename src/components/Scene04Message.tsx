@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion';
 
 const STATEMENTS = [
-  'Life is made of countless moments.',
-  'Some days become special because of the people in them.',
-  'And today is a reminder that you deserve happiness, success, and countless beautiful moments ahead.',
+  'ज़िंदगी अनगिनत ख़ूबसूरत पलों से मिलकर बनी होती है।',
+  'कुछ दिन केवल इसलिए ख़ास बन जाते हैं, क्योंकि उनमें अच्छे लोग शामिल होते हैं।',
+  'और आज का दिन इस बात की याद दिलाता है कि तुम हमेशा ख़ुशियों, शांति, सफलता और अनगिनत मुस्कुराहटों के हक़दार हो।',
 ];
 
 export function Scene04Message() {
@@ -19,9 +19,9 @@ export function Scene04Message() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.45 }}
           transition={{ duration: 0.85 }}
-          className="text-[11px] font-medium tracking-[0.34em] text-[#e5c07b]/85 uppercase sm:text-xs"
+          className="text-xs font-medium tracking-[0.26em] text-[#e5c07b]/90 sm:text-sm"
         >
-          A Quiet Thought
+          एक शांत और प्यारा विचार
         </motion.p>
 
         <motion.h2
@@ -30,9 +30,9 @@ export function Scene04Message() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.45 }}
           transition={{ duration: 0.9, delay: 0.1 }}
-          className="mt-4 font-serif text-[clamp(2.1rem,6vw,3.6rem)] font-medium leading-[1.15] text-[#f8f6f2]"
+          className="mt-4 font-serif text-[clamp(2rem,5.8vw,3.4rem)] font-semibold leading-[1.22] text-[#f8f6f2]"
         >
-          A Small Surprise, With A Big Smile
+          छोटा-सा सरप्राइज़, बड़ी-सी मुस्कान के साथ
         </motion.h2>
 
         <motion.div
@@ -56,10 +56,10 @@ export function Scene04Message() {
                 delay: idx * 0.12,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className={`font-serif leading-[1.4] ${
+              className={`font-serif leading-[1.58] ${
                 idx === 2
-                  ? 'text-[clamp(1.4rem,3.6vw,2.15rem)] font-normal italic text-[#f5e2ba]'
-                  : 'text-[clamp(1.3rem,3.2vw,1.9rem)] font-normal text-[#ded9e8]'
+                  ? 'text-[clamp(1.35rem,3.4vw,2rem)] font-medium text-[#f5e2ba]'
+                  : 'text-[clamp(1.22rem,3vw,1.75rem)] font-normal text-[#e0dae9]'
               }`}
             >
               {line}

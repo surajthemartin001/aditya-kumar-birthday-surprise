@@ -20,19 +20,19 @@ export function MusicControl({
         disabled={!isAvailable}
         aria-label={
           !isAvailable
-            ? 'Ambient sound unavailable in this browser'
+            ? 'इस ब्राउज़र में संगीत उपलब्ध नहीं है'
             : isPlaying
-              ? 'Pause ambient birthday music'
-              : 'Play ambient birthday music'
+              ? 'संगीत बंद करें'
+              : 'मधुर संगीत चालू करें'
         }
         title={
           !isAvailable
-            ? 'Audio unavailable on this device'
+            ? 'ऑडियो उपलब्ध नहीं'
             : isPlaying
-              ? 'Pause ambient music'
-              : 'Play soft ambient melody'
+              ? 'संगीत रोकें'
+              : 'मधुर जन्मदिन संगीत चलाएँ'
         }
-        className="luxury-glass flex min-h-[42px] items-center gap-2.5 rounded-full px-4 py-2 text-xs font-medium tracking-[0.14em] text-[#f8f6f2] uppercase transition-all duration-300 hover:border-[#e5c07b]/50 hover:text-[#f5e2ba] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e5c07b] disabled:cursor-not-allowed disabled:opacity-50"
+        className="luxury-glass flex min-h-[42px] items-center gap-2.5 rounded-full px-4 py-2 text-xs font-medium text-[#f8f6f2] transition-all duration-300 hover:border-[#e5c07b]/50 hover:text-[#f5e2ba] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e5c07b] disabled:cursor-not-allowed disabled:opacity-50"
       >
         {isPlaying ? (
           <>
@@ -42,13 +42,13 @@ export function MusicControl({
               <span className="eq-bar w-[2px] rounded-full bg-[#e5c07b]" />
             </span>
             <Volume2 className="h-3.5 w-3.5 text-[#e5c07b]" />
-            <span className="hidden sm:inline">Sound On</span>
+            <span className="hidden sm:inline">संगीत चालू</span>
           </>
         ) : (
           <>
             <VolumeX className="h-3.5 w-3.5 text-[#a1a1aa]" />
             <span className="hidden sm:inline">
-              {isAvailable ? 'Sound Off' : 'No Audio'}
+              {isAvailable ? 'संगीत बंद' : 'ऑडियो नहीं'}
             </span>
           </>
         )}

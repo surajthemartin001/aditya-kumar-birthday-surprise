@@ -48,8 +48,11 @@
   background-size: 4px 4px;
 }
 
-/* Champagne gold shimmer text */
+/* Champagne gold shimmer text (extra padding prevents Devanagari matra clipping) */
 .text-gold-shimmer {
+  display: inline-block;
+  padding: 0.16em 0.14em 0.2em;
+  margin: -0.16em -0.14em -0.2em;
   background: linear-gradient(
     110deg,
     #c69c52 0%,

@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-script: "Great Vibes", "Cormorant Garamond", cursive;
+
+  --color-midnight: #04040a;
+  --color-deep-navy: #080c1f;
+  --color-royal: #351d68;
+  --color-royal-glow: #7c5cff;
+  --color-gold: #e5c07b;
+  --color-gold-soft: #f5e2ba;
+  --color-gold-deep: #b88d44;
+  --color-ivory: #f8f6f2;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #04040a;
+    color: #f8f6f2;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    overflow-x: clip;
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(91, 56, 168, 0.22), transparent 62%),
+      radial-gradient(ellipse 65% 45% at 85% 45%, rgba(229, 192, 123, 0.06), transparent 60%),
+      radial-gradient(ellipse 70% 55% at 15% 75%, rgba(36, 48, 122, 0.22), transparent 62%),
+      linear-gradient(180deg, #04040a 0%, #070a18 48%, #090616 78%, #04040a 100%);
+    background-attachment: fixed;
+  }
+}
+
+/* Subtle luxury film grain overlay */
+.film-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  opacity: 0.035;
+  background-image: radial-gradient(rgba(248, 246, 242, 0.9) 0.55px, transparent 0.55px);
+  background-size: 4px 4px;
+}
+
+/* Champagne gold shimmer text */
+.text-gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    #c69c52 0%,
+    #f6e4bc 28%,
+    #fff7e2 46%,
+    #e5c07b 66%,
+    #c69c52 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 6.5s ease-in-out infinite;
+}
+
+/* Subtle glass surface */
+.luxury-glass {
+  background: linear-gradient(
+    160deg,
+    rgba(19, 18, 38, 0.66) 0%,
+    rgba(8, 10, 24, 0.78) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(229, 192, 123, 0.18);
+  box-shadow:
+    0 24px 60px -22px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 rgba(255, 248, 232, 0.08);
+}
+
+/* Subtle letter paper surface */
+.letter-surface {
+  background:
+    radial-gradient(ellipse 90% 50% at 50% 0%, rgba(229, 192, 123, 0.09), transparent 60%),
+    linear-gradient(165deg, rgba(16, 15, 30, 0.92) 0%, rgba(8, 9, 20, 0.96) 100%);
+  border: 1px solid rgba(229, 192, 123, 0.28);
+  box-shadow:
+    0 36px 90px -24px rgba(0, 0, 0, 0.92),
+    0 0 60px -24px rgba(229, 192, 123, 0.18),
+    inset 0 1px 0 rgba(255, 245, 220, 0.16);
+}
+
+/* Candle flame flicker */
+.candle-flame {
+  transform-origin: center bottom;
+  animation: flameFlicker 1.9s ease-in-out infinite;
+}
+
+.candle-flame:nth-child(2n) {
+  animation-duration: 1.55s;
+  animation-delay: -0.4s;
+}
+
+.candle-flame-inner {
+  transform-origin: center bottom;
+  animation: flameFlickerInner 1.2s ease-in-out infinite;
+}
+
+/* Smoke puff after blowing out candles */
+.smoke-puff {
+  animation: smokeRise 2.1s ease-out forwards;
+}
+
+/* Equalizer bar animation for music button */
+.eq-bar {
+  animation: eqPulse 1.1s ease-in-out infinite;
+}
+.eq-bar:nth-child(2) {
+  animation-delay: 0.22s;
+}
+.eq-bar:nth-child(3) {
+  animation-delay: 0.44s;
+}
+
+/* Soft floating balloon drift */
+.balloon-drift {
+  animation: balloonFloat 8.5s ease-in-out infinite;
+}
+.balloon-drift-slow {
+  animation: balloonFloat 11s ease-in-out infinite;
+}
+
+@keyframes goldShimmer {
+  0%, 100% {
+    background-position: 0% center;
+  }
+  50% {
+    background-position: 100% center;
+  }
+}
+
+@keyframes flameFlicker {
+  0%, 100% {
+    transform: scaleY(1) scaleX(1) rotate(-1deg);
+  }
+  25% {
+    transform: scaleY(1.09) scaleX(0.94) rotate(2deg);
+  }
+  50% {
+    transform: scaleY(0.94) scaleX(1.05) rotate(-2deg);
+  }
+  75% {
+    transform: scaleY(1.06) scaleX(0.96) rotate(1deg);
+  }
+}
+
+@keyframes flameFlickerInner {
+  0%, 100% {
+    transform: scaleY(1) scaleX(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scaleY(1.12) scaleX(0.9);
+    opacity: 0.8;
+  }
+}
+
+@keyframes smokeRise {
+  0% {
+    opacity: 0.72;
+    transform: translateY(0) scale(0.6);
+  }
+  50% {
+    opacity: 0.42;
+    transform: translateY(-28px) translateX(6px) scale(1.25);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-64px) translateX(-4px) scale(1.9);
+  }
+}
+
+@keyframes eqPulse {
+  0%, 100% {
+    height: 4px;
+  }
+  50% {
+    height: 13px;
+  }
+}
+
+@keyframes balloonFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-18px) rotate(2.5deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-gold-shimmer,
+  .candle-flame,
+  .candle-flame-inner,
+  .balloon-drift,
+  .balloon-drift-slow,
+  .eq-bar {
+    animation: none !important;
+  }
+}

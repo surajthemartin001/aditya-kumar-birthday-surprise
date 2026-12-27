@@ -12,7 +12,7 @@ interface BalloonSpec {
 const DEFAULT_BALLOONS: BalloonSpec[] = [
   {
     id: 'b-left-gold',
-    className: 'left-[2%] top-[14%] sm:left-[6%] opacity-80',
+    className: '-left-4 top-[4%] opacity-40 sm:left-[6%] sm:top-[14%] sm:opacity-80',
     size: 62,
     fillStart: '#fff2cc',
     fillMid: '#e5c07b',
@@ -21,7 +21,7 @@ const DEFAULT_BALLOONS: BalloonSpec[] = [
   },
   {
     id: 'b-left-plum',
-    className: 'left-[8%] bottom-[16%] sm:left-[12%] opacity-65',
+    className: '-left-3 bottom-[5%] opacity-35 sm:left-[12%] sm:bottom-[16%] sm:opacity-65',
     size: 48,
     fillStart: '#b79eff',
     fillMid: '#5f3aa6',
@@ -31,7 +31,7 @@ const DEFAULT_BALLOONS: BalloonSpec[] = [
   },
   {
     id: 'b-right-ivory',
-    className: 'right-[3%] top-[20%] sm:right-[7%] opacity-75',
+    className: '-right-4 top-[8%] opacity-35 sm:right-[7%] sm:top-[20%] sm:opacity-75',
     size: 56,
     fillStart: '#ffffff',
     fillMid: '#dfd5c3',
@@ -41,7 +41,7 @@ const DEFAULT_BALLOONS: BalloonSpec[] = [
   },
   {
     id: 'b-right-gold',
-    className: 'right-[7%] bottom-[14%] sm:right-[13%] opacity-80',
+    className: '-right-4 bottom-[4%] opacity-40 sm:right-[13%] sm:bottom-[14%] sm:opacity-80',
     size: 66,
     fillStart: '#ffeec2',
     fillMid: '#d9ae62',

@@ -1,8 +1,6 @@
 import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 
-const NAME_LETTERS = 'ADITYA KUMAR'.split('');
-
 export function Scene02Reveal() {
   const scrollToCelebration = () => {
     const el = document.getElementById('scene-celebration');
@@ -43,24 +41,31 @@ export function Scene02Reveal() {
 
         <h2
           id="reveal-heading"
-          className="mt-8 flex flex-wrap justify-center font-serif text-[clamp(3rem,11vw,7.4rem)] font-semibold leading-[0.98] tracking-[0.06em]"
+          className="mt-8 flex flex-wrap items-center justify-center gap-x-[0.34em] gap-y-1 font-serif text-[clamp(2.65rem,11.5vw,7.4rem)] font-semibold leading-[1.02] tracking-[0.06em]"
           aria-label="Aditya Kumar"
         >
-          {NAME_LETTERS.map((char, index) => (
-            <motion.span
-              key={`${char}-${index}`}
-              initial={{ opacity: 0, y: 42, filter: 'blur(12px)' }}
-              whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-              viewport={{ once: true, amount: 0.35 }}
-              transition={{
-                delay: 0.35 + index * 0.055,
-                duration: 0.85,
-                ease: [0.22, 1, 0.36, 1],
-              }}
-              className={`text-gold-shimmer inline-block ${char === ' ' ? 'w-[0.36em]' : ''}`}
-            >
-              {char === ' ' ? '\u00A0' : char}
-            </motion.span>
+          {['ADITYA', 'KUMAR'].map((word, wordIdx) => (
+            <span key={word} className="inline-flex whitespace-nowrap">
+              {word.split('').map((char, charIdx) => {
+                const index = wordIdx * 7 + charIdx;
+                return (
+                  <motion.span
+                    key={`${word}-${char}-${charIdx}`}
+                    initial={{ opacity: 0, y: 42, filter: 'blur(12px)' }}
+                    whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+                    viewport={{ once: true, amount: 0.35 }}
+                    transition={{
+                      delay: 0.35 + index * 0.055,
+                      duration: 0.85,
+                      ease: [0.22, 1, 0.36, 1],
+                    }}
+                    className="text-gold-shimmer inline-block"
+                  >
+                    {char}
+                  </motion.span>
+                );
+              })}
+            </span>
           ))}
         </h2>
 
